@@ -14,7 +14,7 @@ nome = input ('Qual seu nome ? ')
 idade = input ('Qual é a sua idade ?')
 peso = input ('Qual é o seu peso ?')
 print (nome,idade,peso) 
-
+ 
 
 
 # ==============================================================================
@@ -57,3 +57,59 @@ peso = input('Qual é o seu peso ? ')
 # Exibe os dados capturados dinamicamente pelo terminal
 print(nome, idade, peso)
 
+
+
+
+
+nome = input('Qual seu nome ?')
+cidade = input('Qual sua cidade ?')
+curso = input ('Qual seu curso ? ')
+print ('Qual seu nome {}'.format(nome))
+print ('Qual sua cidade {}'.format (cidade))
+print ('Qual seu curso {}'.format (curso))
+
+nome = input(' Qual seu nome')
+idade = int(input('Qual sua idade'))
+nova_idade = idade + 5
+print (' seu nome {}'.format(nome)) 
+print (' sua idade {}'.format(idade)) 
+print ('sua nova idade {}'.format(nova_idade))
+
+
+nome = input('Qual seu nome ?')
+idade = int(input('Qual sua idade ?'))
+maior_de_idade = idade >= 18
+print ('Qual seu nome {}'.format(nome))
+print ('Qual sua idade {}'.format(idade))
+print ('E maior de idade ? {}'.format(maior_de_idade))
+
+
+dado = input('Digite o dado')
+print(type(dado))
+if dado.isnumeric():
+    print ('Sim')
+else :
+    print ('Nao')
+
+
+dado = input('Digite o dado')
+print(type(dado))
+print ('E numerico ? {} '.format(dado.isnumeric()))
+
+
+nome =  input('Qual seu nome ?')
+idade = input('Qual sua idade ?')
+print(type(idade))
+print ('E numerico ?{}'.format(idade.isnumeric()))
+print ('Nome do jogaodor {}'.format(nome))
+print ('idade do jogador {}'.format(idade))
+
+
+produto = input('Nome do produto')
+preco_unitario = int(input('Valor unitario'))
+quantidade = int(input('Quantidade do produto'))
+total = quantidade * preco_unitario
+print ('Item {}'.format(produto))
+print ('preco_unitario {}'.format(preco_unitario))
+print ('Quantidade{}'.format(quantidade))
+print ('Total da compra {}'.format(total))
